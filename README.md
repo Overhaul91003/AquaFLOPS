@@ -16,6 +16,20 @@ The folder also contains two separate research extensions:
 
 This repository is the implementation and experiment snapshot described below. The results are model estimates, not metered water use from real data-centre facilities.
 
+## Literature survey and background research
+
+The modelling approach was informed by a review of prior research on data-centre water consumption. The papers below were consulted during model development and provide background for the operational water-consumption model, hybrid cooling, workload shifting, water-stress analysis and water-estimation practices. **ThirstyFLOPS** was selected as the starting point for the operational water-consumption model.
+
+The key papers consulted are:
+
+1. [Spatio-Temporal Shifting to Reduce Carbon, Water, and Land Use Footprints of Cloud Workloads](https://doi.org/10.1016/j.suscom.2026.101498) — workload shifting and its effects on environmental footprints.
+2. [ThirstyFLOPS: Water Footprint Modeling and Analysis Toward Sustainable HPC Systems](https://doi.org/10.1145/3712285.3759804) — the foundational operational and embodied water-footprint framework reviewed for the project.
+3. [WaterSplit: Coordinated On-Site and Off-Site Water Allocation for Sustainable Datacenter Cooling](https://doi.org/10.1109/IPDPS65963.2026.00113) — hybrid cooling and the allocation of on-site and off-site water.
+4. [Beyond CO2 Emissions: The Overlooked Impact of Water Consumption of Information Retrieval Models](https://arxiv.org/abs/2306.16668) — time-dependent water consumption associated with information-retrieval workloads.
+5. [FlexCoolDC: Datacenter Cooling Flexibility for Harmonizing Water, Energy, Carbon, and Cost Trade-offs](https://doi.org/10.1145/3632775.3661936) — flexible dry and evaporative cooling and the resulting water, energy, carbon and cost trade-offs.
+6. [Estimating Data Center Water Use: Best Practices and Critical Questions](https://arxiv.org/abs/2610.04735) — best practices for defining, estimating and reporting data-centre water use.
+7. [Sustainable Data Centers: Modeling Water and Power Demands for Cooling](https://www.tetratech.com/wp-content/uploads/2026/04/Sustainable-Data-Centers-Modeling-Water-and-Power-Demands-for-Cooling-MWAPDFDCIT-Insight.pdf) — climate-dependent cooling configurations and their water and power demands.
+
 ---
 
 ## 1. Project context and objectives
