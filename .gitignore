@@ -5,8 +5,3 @@ venv/
 .venv/
 output/
 outputs/
-traces/
-
-build/
-output/
-traces/

@@ -1,0 +1,143 @@
+{
+    "topology": {
+        "datacenters": [
+            {
+                "clusters": [
+                    {
+                        "name": "C01",
+                        "count": 1,
+                        "hosts": [
+                            {
+                                "name": "compute-gpu-node",
+                                "count": 4,
+                                "cpu": {
+                                    "coreCount": 96,
+                                    "coreSpeed": "2500 MHz",
+                                    "count": 1,
+                                    "vendor": "unknown",
+                                    "modelName": "unknown",
+                                    "architecture": "unknown"
+                                },
+                                "memory": {
+                                    "size": "393216 MiB",
+                                    "speed": "-1 MHz",
+                                    "vendor": "unknown",
+                                    "modelName": "unknown",
+                                    "architecture": "unknown"
+                                },
+                                "gpu": {
+                                    "coreCount": 5120,
+                                    "coreSpeed": "1500 MHz",
+                                    "count": 2,
+                                    "memory": "32768 MiB",
+                                    "memoryBandwidth": "7200000000000 bps",
+                                    "vendor": "unknown",
+                                    "modelName": "unknown",
+                                    "architecture": "unknown",
+                                    "virtualizationOverhead": {
+                                        "type": "none"
+                                    }
+                                },
+                                "cpuPowerModel": {
+                                    "type": "linear",
+                                    "maxPower": "400 W",
+                                    "idlePower": "120 W"
+                                },
+                                "gpuPowerModel": {
+                                    "type": "linear",
+                                    "maxPower": "300 W",
+                                    "idlePower": "50 W"
+                                },
+                                "cpuDistribution": {
+                                    "type": "maxMinFairness"
+                                },
+                                "gpuDistribution": {
+                                    "type": "maxMinFairness"
+                                }
+                            }
+                        ],
+                        "powerSource": null,
+                        "battery": null
+                    }
+                ],
+                "name": "DC-linear",
+                "powerSource": {
+                    "name": "regional-grid",
+                    "maxPower": "9223372036854776000 W",
+                    "carbon": null
+                },
+                "battery": null
+            }
+        ],
+        "clusters": null
+    },
+    "workload": {
+        "type": "trace",
+        "source": {
+            "type": "named",
+            "name": "traces/baseline-workload"
+        },
+        "sampleFraction": 1.0,
+        "submissionTime": null,
+        "scalingPolicy": "NoDelay",
+        "deferAll": false
+    },
+    "allocationPolicy": {
+        "type": "prefab",
+        "prefabName": "ProvisionedCpuGpuCores"
+    },
+    "exportModel": {
+        "exportInterval": "3600000 ms",
+        "printFrequency": 168,
+        "columns": {
+            "battery": {
+                "type": "all"
+            },
+            "cluster": {
+                "type": "all"
+            },
+            "dataCenter": {
+                "type": "all"
+            },
+            "host": {
+                "type": "only",
+                "columns": [
+                    "tasks_running",
+                    "cpu_demand",
+                    "cpu_usage",
+                    "cpu_utilization",
+                    "gpu_usage",
+                    "power_draw",
+                    "energy_usage",
+                    "uptime",
+                    "downtime"
+                ]
+            },
+            "powerSource": {
+                "type": "all"
+            },
+            "service": {
+                "type": "all"
+            },
+            "task": {
+                "type": "all"
+            }
+        },
+        "filesToExport": [
+            "host",
+            "service",
+            "powerSource",
+            "cluster",
+            "datacenter"
+        ]
+    },
+    "failureModel": {
+        "type": "none"
+    },
+    "checkpointModel": null,
+    "maxNumFailures": 10,
+    "seed": 0,
+    "id": 0,
+    "experimentName": "",
+    "name": "0"
+}
